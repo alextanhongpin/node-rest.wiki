@@ -41,29 +41,29 @@ const convict = require('convict')
 
 const config = convict({
   env1: {
-		doc: 'Example string',
-		format: String,
-		default: process.env.ENV1,
-		env: 'ENV1'
-	},
+    doc: 'Example string',
+    format: String,
+    default: process.env.ENV1,
+    env: 'ENV1'
+  },
   env2: {
-		doc: 'Example array',
-		format: Array,
-		default: process.env.ENV2,
-		env: 'ENV2'
-	},
+    doc: 'Example array',
+    format: Array,
+    default: process.env.ENV2,
+    env: 'ENV2'
+  },
   env3: {
-		doc: 'Example integer',
-		format: Number,
-		default: process.env.ENV3,
-		env: 'ENV3'
-	},
+    doc: 'Example integer',
+    format: Number,
+    default: process.env.ENV3,
+    env: 'ENV3'
+  },
   env4: {
-		doc: 'Example boolean',
-		format: Boolean,
-		default: process.env.ENV4,
-		env: 'ENV4'
-	}
+    doc: 'Example boolean',
+    format: Boolean,
+    default: process.env.ENV4,
+    env: 'ENV4'
+  }
 })
 
 const validated = config.validate({ allowed: 'strict' })
