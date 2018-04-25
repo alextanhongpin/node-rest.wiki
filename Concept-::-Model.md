@@ -35,3 +35,16 @@ export default function Model ({ store, schema }) {
   }
 }
 ```
+
+## Usage
+
+```js
+// Instantiate a new model with the provided store and schema
+const model = Model({ store, schema })
+
+// Get item with id = 1
+await model.one(1)
+
+// Create item with id = 2 and name = 'Durian'
+await model.create({ id: 2, name: 'Durian' })
+```
