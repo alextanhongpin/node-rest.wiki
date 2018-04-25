@@ -40,3 +40,16 @@ export default function Store (db) {
   }
 }
 ```
+
+## Usage
+
+```js
+// Initialize a new store by passing the database connection through DI
+const store = Store(db)
+
+// Get the item with id = 1
+await store.get(1)
+
+// Create a new item with id = 2 and name = 'Durian'
+await store.create({ id: 2, name: 'Durian' })
+```
